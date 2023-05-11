@@ -26,7 +26,7 @@ Explain how to use the Windows-10-Customizer script. Describe the available comm
 
 ## Features
 
-List and describe the main features of the Windows-10-Customizer script. Highlight what it can do and how it can customize the Windows 10 operating system. Include screenshots or GIFs if necessary.
+List and describe the main features of the Windows-10-Customizer script. Highlight what it can do and how it can customize the Windows 10 operating system.
 
 ## Contributing
 
